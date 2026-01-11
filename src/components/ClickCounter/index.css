@@ -1,0 +1,25 @@
+/* Write your CSS here */
+.container {
+  background-color: #f1f5f8;
+  min-height: 100vh;
+}
+.heading {
+  color: #2d3a35;
+  font-family: 'Roboto';
+  font-size: 45px;
+  font-weight: bold;
+}
+
+.description {
+  color: #2d3a35;
+  font-family: 'Roboto';
+  font-size: 25px;
+}
+
+.button {
+  background-color: #007bff;
+  border-radius: 5px;
+  font-family: 'Roboto';
+  font-size: 25px;
+  color: #ffffff;
+}
